@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>쇼핑 리스트</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>🛒 쇼핑 리스트</h1>
+
+    <form id="add-form">
+      <input type="text" id="item-input" placeholder="살 물건을 입력하세요" autocomplete="off" required>
+      <input type="number" id="qty-input" placeholder="수량" min="1" value="1">
+      <button type="submit">추가</button>
+    </form>
+
+    <div class="summary">
+      <span id="total-count">0</span>개 항목 ·
+      <span id="done-count">0</span>개 완료
+      <button id="clear-done-btn" type="button">완료 항목 삭제</button>
+    </div>
+
+    <ul id="list"></ul>
+
+    <p id="empty-message" class="empty-message">목록이 비어 있습니다. 첫 항목을 추가해보세요!</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
